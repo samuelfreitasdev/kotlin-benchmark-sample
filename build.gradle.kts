@@ -32,7 +32,7 @@ repositories {
 }
 
 dependencies {
-    implementation("org.openjdk.jmh:jmh-core:0.9")
+    implementation("org.openjdk.jmh:jmh-core:1.37")
     implementation("org.openjdk.jmh:jmh-generator-annprocess:0.9")
 
     testImplementation(kotlin("test"))
