@@ -3,7 +3,7 @@ plugins {
 
     id ("me.champeau.jmh") version "0.7.1"
     id ("io.morethan.jmhreport") version "0.9.0"
-    id("org.jetbrains.kotlin.plugin.allopen") version "1.9.0"
+    id("org.jetbrains.kotlin.plugin.allopen") version "2.5.0"
 
     application
 }
