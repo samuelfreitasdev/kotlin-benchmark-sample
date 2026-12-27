@@ -1,9 +1,9 @@
 plugins {
-    kotlin("jvm") version "1.9.0"
+    kotlin("jvm") version "2.5.0"
 
-    id ("me.champeau.jmh") version "0.7.1"
+    id ("me.champeau.jmh") version "0.7.4"
     id ("io.morethan.jmhreport") version "0.9.0"
-    id("org.jetbrains.kotlin.plugin.allopen") version "1.9.0"
+    id("org.jetbrains.kotlin.plugin.allopen") version "2.5.0"
 
     application
 }
@@ -17,8 +17,8 @@ allOpen {
 
 jmh {
     resultFormat = "JSON"
-    humanOutputFile = project.file("${project.buildDir}/reports/jmh/human.txt") // human-readable output file
-    resultsFile = project.file("${project.buildDir}/reports/jmh/results.json") // results file
+    humanOutputFile = layout.buildDirectory.file("reports/jmh/human.txt") // human-readable output file
+    resultsFile = layout.buildDirectory.file("reports/jmh/results.json") // results file
 
 }
 
@@ -51,7 +51,7 @@ tasks.jmhReport {
 }
 
 kotlin {
-    jvmToolchain(8)
+    jvmToolchain(21)
 }
 
 application {
