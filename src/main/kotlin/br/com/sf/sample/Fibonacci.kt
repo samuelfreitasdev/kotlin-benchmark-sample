@@ -2,7 +2,7 @@ package br.com.sf.sample
 
 object Fibonacci {
 
-    fun memorization(n: Int): Long {
+    fun iterative(n: Int): Long {
         if (n < 2) return n.toLong()
 
         var a = 1L

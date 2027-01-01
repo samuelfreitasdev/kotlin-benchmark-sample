@@ -6,7 +6,7 @@ import kotlin.test.Test
 class FibonacciTest {
     @Test
     fun testFib() {
-        assertEquals(144, Fibonacci.memorization(12))
+        assertEquals(144, Fibonacci.iterative(12))
         assertEquals(144, Fibonacci.classic(12))
         assertEquals(144, Fibonacci.tail(12))
     }
@@ -14,7 +14,7 @@ class FibonacciTest {
     @Test
     fun smallValues() {
         listOf(0L, 1L, 1L, 2L).forEachIndexed { n, expected ->
-            assertEquals(expected, Fibonacci.memorization(n), "memorization($n)")
+            assertEquals(expected, Fibonacci.iterative(n), "iterative($n)")
             assertEquals(expected, Fibonacci.classic(n), "classic($n)")
             assertEquals(expected, Fibonacci.tail(n), "tail($n)")
         }
@@ -22,7 +22,7 @@ class FibonacciTest {
 
     @Test
     fun valuesBeyondIntRange() {
-        assertEquals(2_971_215_073L, Fibonacci.memorization(47))
+        assertEquals(2_971_215_073L, Fibonacci.iterative(47))
         assertEquals(2_971_215_073L, Fibonacci.tail(47))
         assertEquals(12_586_269_025L, Fibonacci.tail(50))
     }
