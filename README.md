@@ -11,6 +11,6 @@ It will generate a report in `build/reports/jmh/index.html`.
 ## Fibonacci algorithms 
 
 - Tail recursive
-- Dynamic programming
+- Iterative (bottom-up)
 - Divide and conquer (classic)
 
