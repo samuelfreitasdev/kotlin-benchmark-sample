@@ -3,6 +3,8 @@ package br.com.sf.sample
 object Fibonacci {
 
     fun memorization(n: Int): Long {
+        if (n < 2) return n.toLong()
+
         var a = 1L
         var b = 1L
 
@@ -22,10 +24,10 @@ object Fibonacci {
     }
 
     fun tail(n: Int): Long {
-        return tail(n, 0, 1).toLong()
+        return tail(n, 0, 1)
     }
 
-    private fun tail(n: Int, a: Int, b: Int): Int {
+    private fun tail(n: Int, a: Long, b: Long): Long {
         if (n == 0) {
             return a
         }
