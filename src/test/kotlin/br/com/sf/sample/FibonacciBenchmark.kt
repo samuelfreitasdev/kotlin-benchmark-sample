@@ -6,9 +6,9 @@ import java.util.concurrent.TimeUnit
 
 @BenchmarkMode(Mode.Throughput)
 @State(Scope.Benchmark)
-@Fork(value = 1, warmups = 0)
-@Warmup(iterations = 0)
-@Measurement(iterations = 2, time = 2, timeUnit = TimeUnit.MILLISECONDS)
+@Fork(value = 1)
+@Warmup(iterations = 3, time = 1, timeUnit = TimeUnit.SECONDS)
+@Measurement(iterations = 5, time = 1, timeUnit = TimeUnit.SECONDS)
 @OutputTimeUnit(TimeUnit.MILLISECONDS)
 class FibonacciBenchmark {
 
@@ -20,11 +20,10 @@ class FibonacciBenchmark {
     private var value = 0
 
     @Benchmark
-    fun fib() {
-        val tmp = Fibonacci.memorization(value)
-//        val tmp = Fibonacci.tail(value)
-//        val tmp = Fibonacci.classic(value)
-        println(tmp)
+    fun fib(): Long {
+        return Fibonacci.memorization(value)
+//        return Fibonacci.tail(value)
+//        return Fibonacci.classic(value)
     }
 
 }
